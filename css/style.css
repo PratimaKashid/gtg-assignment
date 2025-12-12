@@ -1,0 +1,334 @@
+body {
+    font-family: "Inter", sans-serif;
+}
+
+.hero-section {
+    width: 100%;
+    min-height: 100vh;
+    color: #0f3d2e;
+    padding-bottom: 50px;
+}
+
+.hero-section .nav-link {
+    color: #162456 !important;
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16.18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+
+}
+
+.hero-section .nav-link:hover {
+    color: #0a5c40 !important;
+}
+
+.hero-section h1 {
+    color: #0f3d2e;
+}
+
+.dropdown-menu {
+    border-radius: 10px;
+}
+
+.hero-stats h2 {
+    font-size: 42px;
+}
+
+.award {
+    background: linear-gradient(180deg, rgba(3, 46, 21, 0.6) 0%, rgba(1, 102, 48, 0.6) 100%);
+    font-family: Inter;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+
+}
+
+.headingText {
+    line-height: 112.00000000000001%;
+    letter-spacing: -1.33px;
+}
+
+.bannerThreeTxt {
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 72px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    background: linear-gradient(180deg, rgba(3, 46, 21, 0.6) 0%, rgba(1, 102, 48, 0.6) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.shopNow {
+    background: linear-gradient(180deg, #032E15 0%, #016630 100%);
+    font-family: Inter;
+    font-size: 18.2px;
+    line-height: 24px;
+    transition: transform 0.3s ease-in-out;
+}
+.shopNow:hover {
+    transform: scale(1.1);
+}
+.navbar-brand {
+    background: linear-gradient(180deg, rgba(3, 46, 21, 0.6) 0%, rgba(1, 102, 48, 0.6) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: Inter;
+    font-weight: 800 !important;
+    font-size: 30px;
+    line-height: 150%;
+    letter-spacing: 0%;
+}
+
+.textInbanner {
+    font-weight: 300;
+    font-style: Light;
+    font-size: 22px;
+    line-height: 104%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    color: #0D542B;
+}
+
+.paraText {
+    font-weight: 300;
+    font-style: Light;
+    font-size: 16.18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: justify;
+    color: #032E15;
+
+}
+
+.mostPopular {
+    background: linear-gradient(270deg, #032E15 0%, #008236 51.92%, #00C950 100%);
+
+}
+
+.mutedText {
+    color: #B8B8B8;
+}
+
+.priceText {
+    color: #032E15 !important;
+}
+
+.subscription {
+    font-family: Inter;
+    font-weight: 300 !important;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0.9px;
+    vertical-align: middle;
+    color: #032E15;
+
+}
+
+.bulletText {
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 21px;
+    letter-spacing: 0.9px;
+    text-align: justify;
+    text-transform: capitalize;
+    color: #032E15;
+
+}
+
+.chooseText {
+    font-family: Inter;
+    font-weight: 300 !important;
+    font-style: Light;
+    font-size: 16.18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: justify;
+    color: #032E15;
+}
+
+.everyDayText {
+    font-weight: 300 !important;
+    font-size: 16.18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: justify;
+    color: #6F7577;
+}
+
+#addToCartBtn {
+    background: linear-gradient(180deg, #032E15 0%, #016630 100%);
+
+}
+
+#thumbs img {
+    width: 25%;
+    height: auto;
+    object-fit: cover;
+    cursor: pointer;
+    border-radius: 16px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    /* background: #bbb; */
+    cursor: pointer;
+    border: 1.01px solid #032E15
+}
+
+.dot.active {
+    background: #333;
+}
+
+/* Base card styling */
+.accordion-item {
+    border: 1px solid #CDCDCD;
+    border-radius: 10px !important;
+    overflow: hidden;
+    /* important for rounded corners */
+    background-color: #fff;
+    margin-bottom: 15px;
+}
+
+/* Header button */
+.accordion-button {
+    font-weight: 700;
+    font-size: 20px;
+    color: #032E15;
+    background-color: #fff;
+    border-radius: 10px !important;
+    /* top corners */
+    box-shadow: none;
+}
+
+/* Remove Bootstrap’s blue background on active state */
+.accordion-button:not(.collapsed) {
+    background-color: #E7F0FF !important;
+    /* light blue background like screenshot */
+    border-bottom-left-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+}
+
+/* Body section */
+.accordion-body {
+    font-weight: 300;
+    font-size: 16px;
+    padding: 20px;
+}
+
+/* Bottom corners when expanded */
+.accordion-collapse.show {
+    border-bottom-left-radius: 10px !important;
+    border-bottom-right-radius: 10px !important;
+    overflow: hidden;
+}
+
+
+.img-wrap img {
+    border-radius: 30px;
+    object-fit: cover;
+}
+
+#percentSection {
+    background: linear-gradient(180deg, #032E15 0%, #016630 100%);
+
+}
+
+.percentageText {
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-align: center;
+}
+
+.table-section p {
+    color: #032E15;
+}
+
+.table-section h2 {
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #032E15;
+
+}
+
+/* Product Top Images */
+.product-img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Highlight GTG Column */
+.highlight-col {
+    background: #e9f7ee !important;
+    /* light mint green */
+    font-weight: 500;
+}
+
+/* Check & Cross Icons */
+.check {
+    color: #0a3d1f;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.cross {
+    color: #444;
+    font-size: 20px;
+}
+
+/* Row separators */
+.comparison-table tbody tr {
+    border-top: 1px dotted #bbb !important;
+}
+
+/* Improve text spacing */
+.comparison-table td,
+.comparison-table th {
+    padding: 18px 12px !important;
+}
+
+footer {
+    background-color: #032E15;
+}
+
+.footer-links li a,
+.social-list li {
+    font-weight: 300;
+    font-size: 14.16px;
+    line-height: 150%;
+    letter-spacing: 0%;
+}
+
+.subscribe-btn {
+    background-color: #653B09;
+}
+
+.privacyPara {
+    font-weight: 300;
+    font-size: 12.14px;
+    line-height: 150%;
+    letter-spacing: 0%;
+
+}
+
+.controls-bar {
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    justify-content: space-around;
+}
